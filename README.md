@@ -15,7 +15,7 @@
 ### 🚗 About Me
 - Undergraduate at **Kookmin University**, majoring in **AI, Big Data & Management**, with a double major in **Mobility Data Analysis Convergence** and a minor track in **Automobile IT Convergence** (expected Feb. 2028)
 - Member of **FOSCAR**, Kookmin's autonomous vehicle research club, since Mar. 2025
-- **Vice President of X:AI**, Kookmin's AI research society, since Oct. 2026
+- **Vice President of X:AI**, Kookmin's AI research society, since Dec. 2026
 - Interests: autonomous driving systems, perception & tracking, planning & control, reinforcement learning
 
 ### 🏆 Honors & Awards
