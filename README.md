@@ -41,7 +41,7 @@
 
 ### 📄 Publications & Presentations
 - W. Y. Jo, S. H. Kim, **W. H. Jang**, S. M. Han, S. J. Moon, G. E. Park, D. Y. Park, and J. S. Han,
-  *"Quantized Neural Network Warm Start Model Predictive Control and Effective Quantization Range Prediction for Real-Time Autonomous Driving,"* **KSAE 2026 Spring Conference** (Poster), May 2026
+  *"Quantized Neural Network Warm Start Model Predictive Control and Effective Quantization Range Prediction for Real-Time Autonomous Driving,"* **KSAE 2026 Spring Conference** (Poster), May 2026 · [Abstract](https://share.google/FF3y8pvTuBjVsKFqx)
 
 ### 🧰 Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
