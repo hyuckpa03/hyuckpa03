@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Woohyuck Jang 👋</h1>
 <p align="center">
   Autonomous Driving · Robotics · Deep Learning<br/>
-  Department of Automobile and IT Convergence
+  Automobile and IT Convergence
   @ Kookmin University, Seoul
 </p>
 
