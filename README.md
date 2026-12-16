@@ -1,7 +1,8 @@
 <h1 align="center">Hi, I'm Woohyuck Jang 👋</h1>
 <p align="center">
   Autonomous Driving · Robotics · Deep Learning<br/>
-  AI, Big Data & Management @ Kookmin University, Seoul
+  AI, Big Data & Management 
+  @ Kookmin University, Seoul
 </p>
 
 <p align="center">
