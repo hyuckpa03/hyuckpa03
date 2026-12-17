@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Woohyuck Jang 👋</h1>
 <p align="center">
   Autonomous Driving · Robotics · Deep Learning<br/>
-  Automobile and IT Convergence
+  Automobile and IT 
   @ Kookmin University, Seoul
 </p>
 
@@ -17,7 +17,7 @@
 - Undergraduate at **Kookmin University**, majoring in **Automobile and IT Convergence**
 - Member of **FOSCAR**, Kookmin's autonomous vehicle research club, since Mar. 2025
 - **Vice President of X:AI**, Kookmin's AI research society, since Dec. 2026
-- Interests: autonomous driving systems, perception & tracking, planning & control, reinforcement learning
+- Interests: autonomous driving systems, 3D Perception, Multi-Modal Sensor Fusion
 
 ### 🏆 Honors & Awards
 | | |
